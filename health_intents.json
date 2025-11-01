@@ -1,0 +1,224 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good evening", "Is anyone there?", "Hi there",
+        "What's up", "Howdy", "Greetings", "Hola", "Yo", "Sup"
+      ],
+      "responses": [
+        "👋 Hello! I'm your health assistant. How can I help you today?",
+        "Hi there! 😊 Feel free to ask me any health-related questions.",
+        "Hello! 💊 I'm here to assist you with health information."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Take care", "Thanks bye", "Gotta go", "Catch you later"
+      ],
+      "responses": [
+        "👋 Goodbye! Stay healthy and take care!",
+        "See you later! 🌟 Remember to stay active and eat well.",
+        "Take care! 💚 Feel free to return anytime with questions."
+      ]
+    },
+    {
+      "tag": "symptom_info",
+      "patterns": [
+        "What are symptoms of fever?", "Symptoms of cold", "Signs of flu", "How do I know if I have fever?",
+        "What are headache symptoms?", "Symptoms of cough", "Tell me about fever symptoms",
+        "What does fever feel like?", "Cold symptoms", "Flu signs", "I have a fever",
+        "fever signs", "common cold signs", "flu or cold", "headache symptoms", "sore throat symptoms"
+      ],
+      "responses": [
+        "🤒 Fever symptoms include high temperature (over 100.4°F), chills, body aches, tiredness, and sweating. Drink plenty of fluids and rest well.",
+        "🤧 Cold symptoms include runny nose, sneezing, sore throat, mild headache, and congestion. It usually clears up in a few days with rest and fluids.",
+        "😷 Flu symptoms are more intense - high fever, severe body aches, extreme tiredness, dry cough, and sometimes nausea. Rest and see a doctor if it worsens."
+      ]
+    },
+    {
+      "tag": "health_tips",
+      "patterns": [
+        "How can I stay fit?", "Tips for staying healthy", "How to be healthy?",
+        "Give me health tips", "How to improve health?", "Stay fit advice",
+        "Healthy lifestyle tips", "How to maintain good health?", "wellness tips",
+        "how to live healthy", "general health advice", "be healthier"
+      ],
+      "responses": [
+        "💪 Stay healthy by eating balanced meals with veggies and fruits, getting 7-8 hours of sleep, exercising 30 minutes daily, drinking plenty of water, and managing stress. Small steps make a big difference!",
+        "🌟 Focus on nutritious food, daily movement, good sleep, avoiding smoking and excess alcohol, and keeping good hygiene. Consistency is key!",
+        "🍎 Eat whole foods (not processed), stay active with activities you enjoy, drink water throughout the day, and care for your mental health. It's all connected!"
+      ]
+    },
+    {
+      "tag": "diet_tips",
+      "patterns": [
+        "What should I eat for better immunity?", "Diet for immunity", "Foods for immune system",
+        "Best diet for health", "What to eat to stay healthy?", "Nutrition advice",
+        "Healthy food recommendations", "What foods boost immunity?", "immune boosting foods",
+        "healthy eating", "nutritious food", "diet advice", "what to eat"
+      ],
+      "responses": [
+        "🍊 Include citrus fruits, green vegetables, nuts, yogurt, turmeric, and garlic to strengthen your immune system naturally.",
+        "🥗 Fill your plate with colorful fruits, leafy greens, berries, nuts, seeds, and probiotic-rich foods like yogurt for better immunity.",
+        "🌈 Eat a variety of fruits, vegetables, whole grains, lean proteins, and healthy fats. A balanced, colorful plate means a stronger immune system."
+      ]
+    },
+    {
+      "tag": "disease_prevention",
+      "patterns": [
+        "How to prevent diseases?", "Disease prevention tips", "How to avoid getting sick?",
+        "Prevent infections", "How to stay disease-free?", "Avoid illness tips",
+        "prevent getting sick", "how not to get sick", "illness prevention"
+      ],
+      "responses": [
+        "🛡️ Wash your hands regularly, stay up to date with vaccinations, eat nutritious foods, exercise, and keep distance from sick people.",
+        "🧼 Keep clean (especially hands), eat well, stay active, get enough sleep, and manage stress. These basics prevent most illnesses.",
+        "💪 Your health shield: regular handwashing, balanced diet, exercise, vaccinations, and avoid tobacco and excess alcohol."
+      ]
+    },
+    {
+      "tag": "advice_info",
+      "patterns": [
+        "When should I see a doctor?", "Should I visit a doctor?", "When to consult a doctor?",
+        "Do I need medical help?", "When is medical attention needed?", "Doctor consultation advice",
+        "should I go to doctor", "need a doctor", "medical attention"
+      ],
+      "responses": [
+        "👨‍⚕️ See a doctor if symptoms last more than 3 days, worsen, or include high fever, severe pain, or trouble breathing. Better safe than sorry!",
+        "🏥 Don't wait if you have severe symptoms, persistent fever, chest pain, difficulty breathing, or anything that feels really off. Trust your instincts.",
+        "⚕️ Consult a doctor if things don't improve in 3 days, you have chronic conditions, or see emergency warning signs. Your health comes first!"
+      ]
+    },
+    {
+      "tag": "home_remedy",
+      "patterns": [
+        "Home remedies for cold", "Natural cure for fever", "How to cure cold naturally?",
+        "Home treatment for cough", "Natural remedies", "DIY health remedies",
+        "Natural ways to treat cold", "Home remedies for sore throat", "natural treatment",
+        "home cure", "natural healing"
+      ],
+      "responses": [
+        "🍵 Try warm tea or soup, plenty of rest, steam inhalation, honey with ginger, and lots of water. These home remedies work wonders for colds and coughs.",
+        "🌿 Natural relief: warm water with honey and lemon, ginger tea, steam inhalation, rest, and stay warm. Nature's pharmacy at work!",
+        "🏠 Drink warm liquids, gargle with salt water for sore throat, rest well, use a humidifier, and eat vitamin C-rich foods. See a doctor if it worsens."
+      ]
+    },
+    {
+      "tag": "exercise",
+      "patterns": [
+        "What exercises should I do?", "Exercise recommendations", "Best exercises for health",
+        "How much should I exercise?", "Workout tips", "Physical activity advice",
+        "Exercise for beginners", "Fitness routine", "workout plan", "how to exercise",
+        "fitness advice", "training tips"
+      ],
+      "responses": [
+        "🏃 Aim for 30 minutes of moderate activity daily - walking, jogging, cycling, swimming, or yoga. Add strength training 2-3 times weekly.",
+        "💪 Start where you are! Begin with walking, then gradually add cardio, strength training, and flexibility exercises like yoga. Listen to your body.",
+        "🚴 A balanced routine includes cardio (150 mins/week), strength training (2 days/week), and flexibility work. Choose activities you enjoy!"
+      ]
+    },
+    {
+      "tag": "hydration",
+      "patterns": [
+        "How much water should I drink?", "Water intake recommendation", "Hydration tips",
+        "Benefits of drinking water", "Am I drinking enough water?", "Daily water requirement",
+        "water per day", "stay hydrated", "dehydration"
+      ],
+      "responses": [
+        "💧 Drink 8-10 glasses (2-3 liters) daily. Increase intake when exercising, in hot weather, or feeling unwell. Stay hydrated!",
+        "💦 Most adults need 2-3 liters daily. Proper hydration boosts energy, digestion, and skin health. Carry a water bottle!",
+        "🚰 Aim for 8 glasses daily, more if exercising, pregnant, or in hot climates. Light yellow urine is a good hydration indicator."
+      ]
+    },
+    {
+      "tag": "sleep",
+      "patterns": [
+        "How much sleep do I need?", "Sleep recommendations", "Tips for better sleep",
+        "Insomnia help", "Sleep hygiene", "How to improve sleep quality?", "can't sleep",
+        "sleeping problems", "sleep better", "hours of sleep"
+      ],
+      "responses": [
+        "😴 Adults need 7-9 hours of quality sleep nightly. Keep a regular schedule and create a relaxing bedtime routine for best results.",
+        "💤 Better sleep tips: stick to a schedule, avoid screens an hour before bed, keep your room cool and dark, skip late caffeine, and exercise regularly.",
+        "🌙 Aim for 7-9 hours. Go to bed at the same time, reduce blue light exposure, and create a peaceful environment. Quality sleep equals good health!"
+      ]
+    },
+    {
+      "tag": "stress_management",
+      "patterns": [
+        "How to reduce stress?", "Stress management tips", "Dealing with anxiety",
+        "Stress relief methods", "How to calm down?", "Anxiety help", "feel stressed",
+        "managing stress", "anxiety relief", "mental health", "feeling anxious"
+      ],
+      "responses": [
+        "🧘 Try deep breathing, meditation, regular exercise, good sleep, hobbies, and talking to friends, family, or a therapist. You don't have to handle stress alone!",
+        "😌 Powerful stress-busters: deep breathing, yoga, meditation, staying active, time management, and professional help if needed. Your mental health matters!",
+        "🌸 Combat stress by exercising, practicing mindfulness, staying socially connected, getting quality sleep, and doing things you love. Small daily habits add up!"
+      ]
+    },
+    {
+      "tag": "vitamin_info",
+      "patterns": [
+        "What vitamins do I need?", "Vitamin recommendations", "Benefits of vitamin C",
+        "Vitamin D sources", "Essential vitamins", "Vitamin deficiency symptoms",
+        "vitamins for health", "vitamin sources", "supplements"
+      ],
+      "responses": [
+        "💊 Essential vitamins: A (vision), C (immunity), D (bones), E (antioxidant), K (blood clotting), and B-complex (energy). Each plays a unique role!",
+        "🥕 Best sources: fruits, vegetables, whole grains, dairy, and lean proteins. Consult your doctor before taking supplements if you're deficient.",
+        "🍋 Vitamin guide: C from citrus, D from sunlight and fish, A from carrots, B12 from meat and dairy, E from nuts. Variety is key!"
+      ]
+    },
+    {
+      "tag": "weight_management",
+      "patterns": [
+        "How to lose weight?", "Weight loss tips", "Healthy weight management",
+        "How to gain weight?", "Diet for weight loss", "Weight control advice",
+        "losing weight", "weight loss", "gain weight", "maintain weight"
+      ],
+      "responses": [
+        "⚖️ Manage weight by eating balanced meals, controlling portions, exercising regularly, staying hydrated, sleeping well, and avoiding processed foods. Sustainable habits win!",
+        "🏋️ Weight loss: burn more calories through smart eating and exercise. Weight gain: eat more nutritious foods with strength training. Do it healthily!",
+        "🥗 Maintain healthy weight with whole foods, regular activity, good sleep, stress management, and consistency. Lifestyle changes beat crash diets!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Awesome", "Thanks for helping",
+        "Appreciate it", "Great help", "Thank you so much", "Thanks a lot"
+      ],
+      "responses": [
+        "😊 You're welcome! Stay healthy!",
+        "💚 Happy to help! Remember, I provide general information only. Consult a doctor for medical advice.",
+        "🌟 Glad I could help! Feel free to ask more questions anytime."
+      ]
+    },
+    {
+      "tag": "hygiene",
+      "patterns": [
+        "hygiene tips", "personal hygiene", "how to maintain hygiene", "cleanliness tips",
+        "hand washing", "dental hygiene", "oral hygiene", "how to wash hands"
+      ],
+      "responses": [
+        "🧼 Good hygiene basics: wash hands regularly with soap for 20 seconds, brush teeth twice daily, shower regularly, keep nails trimmed, and wear clean clothes.",
+        "🚿 Personal hygiene essentials: frequent handwashing (especially before eating), daily bathing, dental care morning and night, and changing clothes daily.",
+        "👐 Wash hands with soap and water for at least 20 seconds, especially before meals, after bathroom, and when coming home. It's your first defense against illness!"
+      ]
+    },
+    {
+      "tag": "first_aid",
+      "patterns": [
+        "first aid", "minor cuts", "burns treatment", "sprain help", "nosebleed",
+        "bee sting", "insect bite", "small injury", "wound care"
+      ],
+      "responses": [
+        "🩹 For minor cuts: clean with water, apply pressure to stop bleeding, use antiseptic, and cover with a bandage. See a doctor for deep cuts.",
+        "🧊 For sprains: Rest, Ice (20 mins), Compress with bandage, and Elevate (RICE method). Use pain relievers if needed and consult a doctor if severe.",
+        "🔥 For minor burns: cool under running water for 10 minutes, cover with clean cloth, and take pain relief. For serious burns, seek medical help immediately."
+      ]
+    }
+  ]
+}
